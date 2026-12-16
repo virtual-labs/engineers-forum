@@ -2,7 +2,7 @@
 name: Experiment Repository Creation Request
 about: Get your experiment repo created on GitHub under virtual labs organization.
 title: Experiment Repository Creation Request for <fill the lab name here>
-labels: create experiment repos, Extended-Phase-3
+labels: create experiment repos, Phase-4
 assignees: ''
 
 ---
