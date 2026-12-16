@@ -16,7 +16,7 @@ Use this to get your experiment repository created or updated on GitHub under Vi
 
 3. #### Approved Proposal:<!--Please upload the PDF of the approved proposal-->
 
-4. #### Virtual Lab Phase:<!--Please type 2 if the lab was developed during Virtual Labs Phase 2 OR type 3/Ext 3 if the lab was developed during Virtual Labs Phase 3 / Extended Phase 3 OR type 4 if the lab is being developed during Virtual Labs Phase 4 --> 
+4. #### Virtual Lab Phase:<!--Please type 2 if the lab was developed during Virtual Labs Phase 2 OR type 3/Ext 3 if the lab was developed during Virtual Labs Phase 3 / Extended Phase 3 OR type Pre 4 if the lab is being developed during Virtual Labs Pre Phase 4 --> 
 
 5. #### Hosted url:<!--Url of the hosted lab if already been hosted. This is an optional field--> 
 
